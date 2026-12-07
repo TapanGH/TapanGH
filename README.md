@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hey, I'm Tapan (`@TapanGH`) 👋
 
-<!--
-**TapanGH/TapanGH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Gamer · Full-Stack & Data Builder · Professional "Sure, I can figure that out" engineer.**
 
-Here are some ideas to get you started:
+I like building software wherever the problem lives — backend pipelines, data plumbing, cloud ETLs, or frontend UIs. If something's broken, unorganized, or stuck in 2,696 raw medical files, I'll happily turn it into something clean that actually runs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### ⚙️ Current Loadout
+- **Main Quests:** Full-stack engineering, Data Engineering, AI/ML tooling
+- **Inventory:** Python · SQL · TypeScript/JS · Streamlit · Docker · Cloud ETL (Azure) · Git
+- **Side Quests:** Competitive gaming, automating boring things, and arguing with schemas until they pass CI
+
+---
+
+#### 📌 Featured Builds
+- **[CTScans_DataEng_Assignment](https://github.com/TapanGH/CTScans_DataEng_Assignment)** — Turned a raw LIDC-IDRI chest CT archive into a modular DICOM ETL pipeline, radiologist XML parser, clinical QA suite, 3NF SQLite/Parquet warehouse, and interactive Streamlit slice explorer.
+- **[OlympicsDataETLAzure](https://github.com/TapanGH/OlympicsDataETLAzure)** — Cloud data engineering ETL workflow on Azure.
+
+---
+
+> *"Jack of all trades, master of shipping what needs to get done."*
