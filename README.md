@@ -14,8 +14,8 @@ I like building software wherever the problem lives — backend pipelines, AI ag
 ---
 
 #### 📌 Featured Builds
-- **[AnomaGuard (`audit-guru`)](https://github.com/saloni18suman/audit-guru)** *(IIT Project · Graded **90/100**)* -> AI expense-audit assistant that runs PDF invoices and reimbursement forms through a LangGraph **OCR → Validation → Audit** multi-agent pipeline with RAG policy checks, AWS S3/SQS workers, AI summarization, and a role-based review dashboard.
-- **[CTScans_DataEng_Assignment](https://github.com/TapanGH/CTScans_DataEng_Assignment)** — Turned a raw LIDC-IDRI chest CT archive into a modular DICOM ETL pipeline, radiologist XML parser, clinical QA suite, 3NF SQLite/Parquet warehouse, and interactive Streamlit slice explorer.
-- **[OlympicsDataETLAzure](https://github.com/TapanGH/OlympicsDataETLAzure)** — Cloud data engineering ETL workflow on Azure.
+- **[AnomaGuard (`audit-guru`)](https://github.com/saloni18suman/audit-guru)** *(IIT Project · Graded **90/100**)* : AI expense-audit assistant that runs PDF invoices and reimbursement forms through a LangGraph **OCR → Validation → Audit** multi-agent pipeline with RAG policy checks, AWS S3/SQS workers, AI summarization, and a role-based review dashboard.
+- **[CTScans_DataEng_Assignment](https://github.com/TapanGH/CTScans_DataEng_Assignment)** : Turned a raw LIDC-IDRI chest CT archive into a modular DICOM ETL pipeline, radiologist XML parser, clinical QA suite, 3NF SQLite/Parquet warehouse, and interactive Streamlit slice explorer.
+- **[OlympicsDataETLAzure](https://github.com/TapanGH/OlympicsDataETLAzure)** : Cloud data engineering ETL workflow on Azure.
 
 ---
