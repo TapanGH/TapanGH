@@ -2,7 +2,7 @@
 
 **Gamer · Full-Stack & Data Builder · Professional "Sure, I can figure that out" engineer.**
 
-I like building software wherever the problem lives — backend pipelines, data plumbing, cloud ETLs, or frontend UIs. If something's broken, unorganized, or stuck in 2,696 raw medical files, I'll happily turn it into something clean that actually runs.
+I like building software wherever the problem lives. Backend pipelines, data plumbing, cloud ETLs, or frontend UIs. If something's broken, unorganized, or stuck in 2,696 raw medical files, I'll happily turn it into something clean that actually runs.
 
 ---
 
