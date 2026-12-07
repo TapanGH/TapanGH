@@ -18,5 +18,3 @@ I like building software wherever the problem lives. Backend pipelines, data plu
 - **[OlympicsDataETLAzure](https://github.com/TapanGH/OlympicsDataETLAzure)** — Cloud data engineering ETL workflow on Azure.
 
 ---
-
-> *"Jack of all trades, master of shipping what needs to get done."*
